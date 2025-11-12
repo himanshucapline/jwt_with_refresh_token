@@ -1,5 +1,23 @@
-GET http://localhost:4000/posts
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiSm9obiIsImlhdCI6MTc2Mjk0MDk4M30.taCtdDNF_4dOwWzXwSMrPJ0NsIEAdPG5IAwvnBtZYmU
+GET http://localhost:3000/posts
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiSm9obiIsImlhdCI6MTc2Mjk0MjAwOSwiZXhwIjoxNzYyOTQyOTA5fQ.yGK9DbWRPxXUerZHPm0M9-cKtB3AvrkjEu66FxcNN8s
+###
+
+POST http://localhost:4000/token
+Content-Type: application/json
+
+{
+    "token": ""
+}
+
+###
+
+DELETE http://localhost:4000/logout
+Content-Type: application/json
+
+{
+    "token": ""
+}
+
 ###
 
 POST http://localhost:4000/login
